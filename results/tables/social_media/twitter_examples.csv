@@ -1,0 +1,6 @@
+dataset,query_id,target,image_sha256,observation
+twitter2015,twitter2015:test:228,Henry,4f6a8cce385428491293c2019528d1e3568ee718a493d3fdaf40e29da7d2ad31,The quotation names an author without stating a stance.
+twitter2015,twitter2015:test:288,Dean Smith,2fad3ebb7eef8f8ad2b8ed07dd38ee5815cfeeb6b92713e90dc8ae099143e631,A tribute requires knowledge of the four corners offense.
+twitter2017,twitter2017:test:1104,Ryan Tannehill,76b7453ae6ae6562174b82a83ef2839377a9b7906315e9d1f2cce977c9cdd368,The request for a new quarterback is expressed in the tweet.
+twitter2017,twitter2017:test:825,Lady Gaga,e736973af72ea226d020c08c8f5551090dfde7e8e5132734931db03dd0141abc,The poll concerns a different person from the named target.
+twitter2017,twitter2017:test:826,Lady Gaga,e736973af72ea226d020c08c8f5551090dfde7e8e5132734931db03dd0141abc,The source repeats the same tweet and image with the same named target.

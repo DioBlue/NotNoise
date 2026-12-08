@@ -1,0 +1,98 @@
+{
+  "D_A": {
+    "generator_ids": [
+      "codex-assistant:user-reported-gpt-6-astra-xhigh"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "8ce47093edbec7663d5c4fb9651ac7da280ab207713606eadafb24db05fe9316"
+  },
+  "D_S": {
+    "generator_ids": [
+      "deepseek-flash"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "62c47747daefd955c0e9d978818f007e04bc2d5b8050613096dcc1224a3d2a87"
+  },
+  "D_V/gpt6": {
+    "generator_ids": [
+      "gpt-6-astra"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "0a301c1a658066e104cefb1a90a0ff6a0d7da2c81c8cfaa8715744e6251dddaa"
+  },
+  "D_V/qwen3vl": {
+    "generator_ids": [
+      "Qwen3-VL-4B-Instruct"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "46762755f7e6f2343073ea684ede0dda2d0043600242d5d74dd423825b4b3a11"
+  },
+  "D_V/qwen35": {
+    "generator_ids": [
+      "Qwen3.5-4B"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "d03bdffc5de29db117b8957290262ceaa081cb83a2443ad4ba1f35999de0c61f"
+  },
+  "D_V/internvl": {
+    "generator_ids": [
+      "InternVL3.5-8B"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "ceff1fba8a81d5c951f5872acccbc70042b62f90cd24ea7c3fd3d0907c67f0c1"
+  },
+  "D_V/gemma4": {
+    "generator_ids": [
+      "Gemma4-12B-it-QAT-Q4_0"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "f7c2ef1caa47fb2bc0b30ad59b8e62e2947f3eca4db1be1e3e070ec5b8268da5"
+  },
+  "D_V/qwen38": {
+    "generator_ids": [
+      "Qwen3.8-27B-UD-Q4_K_XL"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "58adf43f473ab090b590eec60032dfe91472c5cdcbd532500deaab2e246ef692"
+  },
+  "D_V/minicpm47": {
+    "generator_ids": [
+      "MiniCPM-V-4.7-35B-A3B-Q4_K_M-16x"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "fad5e7e295e4a0077232aca6b3b384990dcc3f131ac79b801a00f245f23ca318"
+  },
+  "D_V/deepseek-none": {
+    "generator_ids": [
+      "deepseek-flash"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "dd3df6d799cdf545966b281c55a67161fbdb28d88b5b8582fa79471151f4178f"
+  },
+  "D_V/deepseek-high": {
+    "generator_ids": [
+      "deepseek-flash"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "6005cd8150d143f9fe830a1e55b7b2a3d7cf517e6da6f3b1cfdb184a856a544f"
+  },
+  "D_V/kimi": {
+    "generator_ids": [
+      "kimi-k3.1-pro"
+    ],
+    "records": 211,
+    "usable": 211,
+    "source_file_sha256": "100bec94af7b3ce423032c3baa6c7e52215e2ab571b390bbcd16ba5a3b2efcd2"
+  }
+}

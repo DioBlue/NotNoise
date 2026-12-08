@@ -1,0 +1,25 @@
+{
+  "experiment": "encoder_ft_v1",
+  "baseline_config": "configs/joint_baseline.json",
+  "anchor_config": "configs/mechanism_anchors.json",
+  "runs_root": "runs/encoder_ft_v1/b64",
+  "feature_root": "cache/features/encoder_ft_v1/b64",
+  "resource_receipt": "reports/encoder_ft_resource_b64.json",
+  "seeds": [42, 13, 87],
+  "q_policy": "frozen_independent_cached",
+  "precision": "float32",
+  "gradient_checkpointing": true,
+  "training": {
+    "epochs": 15,
+    "batch_size": 64,
+    "micro_batch_size": 64,
+    "gradient_accumulation_steps": 1,
+    "text_lr": 0.00002,
+    "vision_lr": 0.00001,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "log_every_steps": 20,
+    "cpu_threads": 4
+  }
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "film_id": "film_01",
+    "title": "Broken Blossoms",
+    "filename": "Broken_Blossoms.mp4",
+    "size_bytes": 426837856,
+    "sha256": "332ab3f211d0e62eab1effb0dc0b7870f07e27b400465de5e9cbbc8d6c19cee1",
+    "item_url": "https://archive.org/details/Broken.Blossoms",
+    "download_url": "https://archive.org/download/Broken.Blossoms/Broken_Blossoms.mp4"
+  },
+  {
+    "film_id": "film_02",
+    "title": "Behind the Screen",
+    "filename": "CC_1916_11_13_BehindtheScreen.mpg",
+    "size_bytes": 203507716,
+    "sha256": "c7959f1cd65d0670199487396718c3cfdbc128db777b878ab9add8835098f52b",
+    "item_url": "https://archive.org/details/CC_1916_11_13_BehindtheScreen",
+    "download_url": "https://archive.org/download/CC_1916_11_13_BehindtheScreen/CC_1916_11_13_BehindtheScreen.mpg"
+  },
+  {
+    "film_id": "film_03",
+    "title": "One A.M.",
+    "filename": "CC_1916_08_07_One_A_M.mpg",
+    "size_bytes": 174575620,
+    "sha256": "f9495f9dda996ca358c14a2d0d8c6324331cbc559ecdb566bdc379037f28b939",
+    "item_url": "https://archive.org/details/CC_1916_08_07_One_A_M",
+    "download_url": "https://archive.org/download/CC_1916_08_07_One_A_M/CC_1916_08_07_One_A_M.mpg"
+  },
+  {
+    "film_id": "film_04",
+    "title": "The Count",
+    "filename": "CC_1916_09_04_TheCount.mpg",
+    "size_bytes": 206403588,
+    "sha256": "c374e6de5c806fe4b5e8a6766ed5d6429fccc13a107f36312d75cf5052f713dc",
+    "item_url": "https://archive.org/details/CC_1916_09_04_TheCount",
+    "download_url": "https://archive.org/download/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount.mpg"
+  },
+  {
+    "film_id": "film_05",
+    "title": "The Adventurer",
+    "filename": "CC_1917_10_22_TheAdventurer.mpg",
+    "size_bytes": 194140164,
+    "sha256": "7fe646484a5f3659fbbf9152e0add7b9ea5caeb3dbdbeb887dffa3a0ed241a71",
+    "item_url": "https://archive.org/details/CC_1917_10_22_TheAdventurer",
+    "download_url": "https://archive.org/download/CC_1917_10_22_TheAdventurer/CC_1917_10_22_TheAdventurer.mpg"
+  },
+  {
+    "film_id": "film_06",
+    "title": "The Cure",
+    "filename": "CC_1917_04_16_TheCure.mpeg",
+    "size_bytes": 195643396,
+    "sha256": "5c295de1d2e7fedc5b5834d82b72a79ddb153876b59c7b5c460543bb7460a7ca",
+    "item_url": "https://archive.org/details/CC_1917_04_16_TheCure",
+    "download_url": "https://archive.org/download/CC_1917_04_16_TheCure/CC_1917_04_16_TheCure.mpeg"
+  },
+  {
+    "film_id": "film_07",
+    "title": "The Fireman",
+    "filename": "CC_1916_06_12_TheFireman.mpg",
+    "size_bytes": 163696644,
+    "sha256": "6b3a60e7e6e58a48ec0b7aa1ceab4e01383411fee451a3359cfa173c3f04b051",
+    "item_url": "https://archive.org/details/CC_1916_06_12_TheFireman",
+    "download_url": "https://archive.org/download/CC_1916_06_12_TheFireman/CC_1916_06_12_TheFireman.mpg"
+  },
+  {
+    "film_id": "film_08",
+    "title": "The Floorwalker",
+    "filename": "CC_1916_05_15_TheFloorwalker.mpg",
+    "size_bytes": 202383364,
+    "sha256": "e1f7ff9908feb5c2c51a8b7ed34d7262067f6006f231ba6986b634b2a82aa8f3",
+    "item_url": "https://archive.org/details/CC_1916_05_15_TheFloorwalker",
+    "download_url": "https://archive.org/download/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker.mpg"
+  },
+  {
+    "film_id": "film_09",
+    "title": "The Immigrant",
+    "filename": "CC_1917_06_17_TheImmigrant.mpg",
+    "size_bytes": 204546052,
+    "sha256": "c5696a837fc9a96d3e8585feec0f947e1b06e3bcfc498e50f66871f7815f476a",
+    "item_url": "https://archive.org/details/CC_1917_06_17_TheImmigrant",
+    "download_url": "https://archive.org/download/CC_1917_06_17_TheImmigrant/CC_1917_06_17_TheImmigrant.mpg"
+  },
+  {
+    "film_id": "film_10",
+    "title": "The Pawnshop",
+    "filename": "CC_1916_10_02_ThePawnshop.mpg",
+    "size_bytes": 211361796,
+    "sha256": "6040084ece5e4d36e6ff121dac151f68d5fe8d17436f8b170e8c234a2827a88e",
+    "item_url": "https://archive.org/details/CC_1916_10_02_ThePawnshop",
+    "download_url": "https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop.mpg"
+  },
+  {
+    "film_id": "film_11",
+    "title": "The Rink",
+    "filename": "CC_1916_12_04_TheRink.mpg",
+    "size_bytes": 199399428,
+    "sha256": "67ed13628d171aad26f8cc17a8c547be7ffd1178b7eb3d5a1487e3cf97cf1ad5",
+    "item_url": "https://archive.org/details/CC_1916_12_04_TheRink",
+    "download_url": "https://archive.org/download/CC_1916_12_04_TheRink/CC_1916_12_04_TheRink.mpg"
+  },
+  {
+    "film_id": "film_12",
+    "title": "The Vagabond",
+    "filename": "CC_1916_07_10_TheVagabond.mpg",
+    "size_bytes": 256571396,
+    "sha256": "302dbea0f98add4bc9ccaa4bff69f1e0bdface7b64b74d184478b8db18e3fb4a",
+    "item_url": "https://archive.org/details/CC_1916_07_10_TheVagabond",
+    "download_url": "https://archive.org/download/CC_1916_07_10_TheVagabond/CC_1916_07_10_TheVagabond.mpg"
+  },
+  {
+    "film_id": "film_13",
+    "title": "Seven Years Bad Luck",
+    "filename": "Seven Years Bad Luck.avi",
+    "size_bytes": 669220700,
+    "sha256": "a89876280b7b26cb2caab01d86e4c9d1034e6566d85d57880957766a45219128",
+    "item_url": "https://archive.org/details/silent-seven-years-bad-luck",
+    "download_url": "https://archive.org/download/silent-seven-years-bad-luck/Seven%20Years%20Bad%20Luck.avi"
+  }
+]

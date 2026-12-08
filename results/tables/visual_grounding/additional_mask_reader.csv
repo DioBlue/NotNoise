@@ -1,0 +1,4 @@
+model,condition,queries,macro_f1,accuracy
+deepseek-none,V_full,227,60.35,63.44
+deepseek-none,V_key,227,41.72,55.95
+deepseek-none,V_sham,227,63.23,66.52

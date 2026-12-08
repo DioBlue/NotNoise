@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "experiment": "mechanism_anchors_v1",
+  "baseline_config": "configs/joint_baseline.json",
+  "baseline_runs_root": "runs/joint_baseline_v1",
+  "baseline_feature_root": "cache/features/joint_baseline_v1",
+  "conditions": ["C-A50", "C-A10", "F-full"],
+  "seeds": [42, 13, 87],
+  "training": {
+    "hidden_size": 128,
+    "epochs": 15,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "log_every_steps": 20,
+    "cpu_threads": 4
+  },
+  "ecml": {"dropout": 0.1, "annealing": {"C-A50": 50, "C-A10": 10}, "conflict_weight": 1.0},
+  "misa": {
+    "cmd_weight": 1.0,
+    "diff_weight": 0.3,
+    "recon_weight": 1.0,
+    "cmd_moments": 5,
+    "head_dropout": 0.5,
+    "attention_dropout": 0.1,
+    "attention_heads": 2,
+    "feedforward_dim": 2048
+  }
+}

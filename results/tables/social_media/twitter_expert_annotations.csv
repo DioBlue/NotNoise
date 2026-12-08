@@ -1,0 +1,9 @@
+dataset,sampled_cases,measure,percent,delta_from_text_consistency,source,source_url
+twitter2015,200,textual_sentiment_consistency,93,0,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2015,200,visual_sentiment_consistency,47.50,-45.50,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2015,200,no_target,44.50,-48.50,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2015,200,co_determination,22,-71,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2017,200,textual_sentiment_consistency,79,0,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2017,200,visual_sentiment_consistency,70.50,-8.50,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2017,200,no_target,17,-62,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/
+twitter2017,200,co_determination,55,-24,"Ye et al. (2023), Figure 3",https://aclanthology.org/2023.findings-emnlp.21/

@@ -1,0 +1,13 @@
+datasets/*
+!datasets/put_datasets_here.txt
+models/
+runs/
+cache/
+data/prepared/
+reports/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+.pytest_cache/
+.env

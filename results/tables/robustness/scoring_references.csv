@@ -1,0 +1,10 @@
+reference,queries,frames,negative,neutral,positive,add_frame,add_frame_models_positive,add_description,add_description_models_positive,gain_difference,gain_difference_models_positive
+C1,227,211,64,113,50,7.62,9,3.59,7,4.03,7
+A,227,211,80,79,68,5.41,8,3.23,8,2.18,6
+B,227,211,59,91,77,6.56,9,4.14,9,2.42,5
+AB,132,125,42,46,44,8.23,9,3.75,7,4.48,6
+ABC,94,90,26,38,30,9.89,9,5.02,7,4.87,6
+C1_on_AB,132,125,34,64,34,7.82,9,3.73,8,4.09,6
+A0_214,214,198,63,72,79,9.59,9,1.53,7,8.06,8
+H1_raw_214,214,198,59,111,44,6.42,9,2.43,6,3.99,7
+C1_214,214,198,57,109,48,7.23,9,3.38,8,3.85,8

@@ -1,0 +1,15 @@
+measure,count
+films,13
+candidate_frames,1040
+proposed_queries,256
+retained_original,218
+accepted_replacement,9
+excluded_without_replacement,29
+retained_queries,227
+retained_frames,211
+region_masks,454
+hand_refined_masks,320
+shared_descriptions,211
+revised_descriptions,41
+shortest_description_words,39
+longest_description_words,62

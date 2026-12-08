@@ -1,0 +1,30 @@
+{
+  "experiment": "clip_roberta_v1",
+  "base_config": "configs/round1.json",
+  "tokenizer_path": "models/ViT-B32",
+  "runs_root": "runs/clip_roberta_v1",
+  "cache_root": "cache/clip_roberta_v1",
+  "check_root": "reports/clip_roberta_checks_v1",
+  "datasets": ["twitter2015", "twitter2017"],
+  "seeds": [42, 13, 87],
+  "conditions": ["T", "V"],
+  "roberta_mode": "frozen",
+  "clip_length": 77,
+  "aspect_length": 32,
+  "native_length": 128,
+  "prefix_tokens": 8,
+  "projector_hidden": 512,
+  "dropout": 0.1,
+  "feature_batch_size": 32,
+  "training": {
+    "epochs": 15,
+    "batch_size": 32,
+    "micro_batch_size": 16,
+    "projector_lr": 0.001,
+    "roberta_lr": 0.00002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "gradient_clip_norm": 1.0,
+    "cpu_threads": 4
+  }
+}

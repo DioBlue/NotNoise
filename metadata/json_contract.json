@@ -1,0 +1,32 @@
+{
+  "version": "masc_strict_json_v2",
+  "classification": {
+    "name": "masc_sentiment",
+    "instruction": "Output only one JSON object matching the required schema. The only key is label; its value must be negative, neutral, or positive. Do not output explanations, confidence, reasoning, markdown, or extra keys.",
+    "schema": {
+      "type": "object",
+      "properties": {"label": {"type": "string", "enum": ["negative", "neutral", "positive"]}},
+      "required": ["label"],
+      "additionalProperties": false
+    }
+  },
+  "caption": {
+    "name": "masc_visual_description",
+    "instruction": "Return the requested visible-scene description as a JSON object with the sole key description and a string value. Do not output markdown, commentary, reasoning, or extra keys. The description itself must obey the existing word limit and visual-only instructions.",
+    "schema": {
+      "type": "object",
+      "properties": {"description": {"type": "string"}},
+      "required": ["description"],
+      "additionalProperties": false
+    }
+  },
+  "policy": {
+    "primary_inference_mode": "non_thinking",
+    "models_without_thinking_switch": "instruct_default_without_explicit_cot_guidance",
+    "thinking_analysis_role": "robustness",
+    "invalid_output": "preserve_raw_and_count_failure",
+    "repair": false,
+    "extract_json_substring": false,
+    "fallback_to_prompt_only": false
+  }
+}

@@ -1,0 +1,10 @@
+model,track,scope,n,films,changed,frame_only,shared_only,both_wrong_changed,recovered
+minicpm47,C1,all,227,13,94,39,41,14,21
+minicpm47,A,all,227,13,94,33,40,21,14
+minicpm47,B,all,227,13,94,33,41,20,18
+minicpm47,AB,all,132,13,54,21,24,9,11
+minicpm47,ABC,all,94,13,35,14,17,4,9
+minicpm47,C1_on_AB,all,132,13,54,22,25,7,11
+minicpm47,A0_214,all,214,13,87,43,29,15,23
+minicpm47,H1_raw_214,all,214,13,87,35,39,13,18
+minicpm47,C1_214,all,214,13,87,36,38,13,19

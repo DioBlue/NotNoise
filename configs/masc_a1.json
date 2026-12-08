@@ -1,0 +1,18 @@
+{
+  "experiment": "masc_a1_v1",
+  "base_config": "configs/joint_baseline.json",
+  "feature_root": "cache/features/masc_a1_v1",
+  "runs_root": "runs/masc_a1_v1",
+  "audit_root": "reports/masc_a0_20261026",
+  "resource_receipt": "reports/masc_a1_engineering.json",
+  "seeds": [42, 13, 87],
+  "datasets": ["twitter2015", "twitter2017"],
+  "conditions": ["V-C0-Rcls", "V-C0-Rmean", "V-C0-Rconst", "V-C0-Rq", "V-C1-Rcls", "V-C1-Rmean", "V-C1-Rconst", "V-C1-Rq", "T-Rmean", "T-Rconst", "T-Rq", "Q"],
+  "extraction_batch_size": 32,
+  "precision": "float32",
+  "training": {
+    "hidden_size": 128, "dropout": 0.1, "epochs": 15, "batch_size": 64,
+    "learning_rate": 0.001, "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0, "log_every_steps": 20, "cpu_threads": 4
+  }
+}

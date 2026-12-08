@@ -1,0 +1,13 @@
+model,contrast,queries,gain_pp,ci_low,ci_high,corrected,new_errors,both_wrong_changed
+qwen3vl,V_full_DS minus DS,227,10.24,6.37,14.81,16,5,4
+qwen3vl,V_full_DS minus V_full,227,-3.96,-10.33,3.31,15,22,6
+qwen35,V_full_DS minus DS,227,10.92,1.60,19.96,31,24,10
+qwen35,V_full_DS minus V_full,227,-2.37,-7.27,1.91,19,23,8
+internvl,V_full_DS minus DS,227,17.83,9.35,26.14,25,9,7
+internvl,V_full_DS minus V_full,227,-6.66,-12.78,-1.42,28,32,6
+gemma4,V_full_DS minus DS,227,10.97,2.80,18.95,18,9,3
+gemma4,V_full_DS minus V_full,227,-11.68,-21.82,-4.23,15,30,4
+qwen38,V_full_DS minus DS,227,11.33,6.36,16.99,18,7,2
+qwen38,V_full_DS minus V_full,227,-8.08,-12.61,-3.44,9,19,3
+minicpm47,V_full_DS minus DS,227,12.76,4.37,20.96,33,16,7
+minicpm47,V_full_DS minus V_full,227,-4.21,-7.76,-0.86,21,23,7

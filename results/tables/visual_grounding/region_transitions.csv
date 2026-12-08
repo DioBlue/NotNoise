@@ -1,0 +1,7 @@
+model,corrected,new_errors,still_wrong,changed,neutral_full,neutral_surroundings
+qwen3vl,21,15,5,41,175,223
+qwen35,28,31,8,67,99,149
+internvl,24,28,6,58,137,214
+gemma4,16,20,3,39,149,203
+qwen38,20,16,5,41,173,213
+minicpm47,16,21,10,47,99,179

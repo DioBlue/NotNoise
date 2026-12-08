@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "data_root": "datasets/MASC/MASC_Twitter_images",
+  "prepared_root": "data/prepared/round1",
+  "models": {
+    "qwen": "models/Qwen-VL-4B-Instruct",
+    "text": "models/roberta_base",
+    "vision": "models/ViT-B32"
+  },
+  "model_inventory": "reports/model_inventory.json",
+  "datasets": [
+    "twitter2015",
+    "twitter2017"
+  ],
+  "view": "group_clean",
+  "pilot_records": 128,
+  "seed": 42,
+  "max_text_length": 128,
+  "qwen": {
+    "min_pixels": 65536,
+    "max_pixels": 262144,
+    "max_new_tokens": 256
+  },
+  "probe": {
+    "hidden_size": 128,
+    "dropout": 0.1,
+    "epochs": 15,
+    "patience": 15,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "log_every_steps": 20,
+    "early_stopping": false,
+    "activation": "relu",
+    "save_dev_epochs": true
+  },
+  "experiment": "joint_baseline_v1",
+  "conditions": [
+    "text",
+    "image",
+    "joint"
+  ],
+  "qwen_protocol": "masc3",
+  "independent_feature_root": "cache/features/round1"
+}

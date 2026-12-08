@@ -1,0 +1,5 @@
+Source videos: videos/
+Extracted frames: frames/
+Rendered region conditions: regions/
+Twitter data: MASC/MASC_Twitter_images/
+See README.md for downloads and commands.
